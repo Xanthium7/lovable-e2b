@@ -10,7 +10,6 @@ import {
   writeFile,
 } from "./tools";
 import { CODING_AGENT_SYSTEM_PROMPT } from "./prompt";
-import { stdout } from "bun";
 
 const ai = new GoogleGenAI({ apiKey: process.env.GEMINI_API_KEY });
 
